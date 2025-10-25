@@ -1,7 +1,5 @@
 # Dependencies
 node_modules/
-__pycache__/
-*.pyc
 
 # Environment variables
 .env
@@ -24,4 +22,6 @@ logs/
 # Build outputs
 dist/
 build/
-*.egg-info/
+
+# TypeScript
+*.tsbuildinfo
